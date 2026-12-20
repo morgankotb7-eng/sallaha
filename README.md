@@ -67,3 +67,7 @@ Clear "Done" messages after a fix, an e-mail or a ticket (with a reference numbe
 mouse, printer or USB device with a driver problem and gets IT the details; it installs no driver), an updates check (pending
 restart, Office update), and fixes from a hands-on test on a real laptop (language and colour switch, Arabic counts and
 right-to-left numbers, health score explained on hover). Details: `CHANGELOG.md`, design: `docs/designs/v4.1-done-devices-updates.md`.
+
+## License
+Copyright (c) 2026 Mohamed Kotb El-Zomrany. All rights reserved. You may read the code and try Sallaha on your own PC;
+copying, changing, re-publishing or removing the author's name needs written permission. Full terms: `LICENSE`.
