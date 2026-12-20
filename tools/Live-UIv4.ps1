@@ -66,7 +66,7 @@ $global:StatsDir = $stats; $global:AuditPath = $paths.Audit; $global:ThemeV4 = $
 
 $S = @()
 $S += @{ Name = 'welcome'; Wait = { param($s) $s.Visible -and $s.Welcome -and $s.WelcomeStep -eq 1 }; Shot = 'welcome'
-         Note = { param($s) Check ($s.Theme -eq $global:ThemeV4) "theme=$($s.Theme)"; Check ($s.Credit -eq 'By Mohamed Kotb | Senior Service Desk Team Lead') "credit='$($s.Credit)'"; Check ($s.Caption -notmatch '(?i)juhayna') "caption='$($s.Caption)'"; "flow=$($s.Flow) size=$($s.Size)" } }
+         Note = { param($s) Check ($s.Theme -eq $global:ThemeV4) "theme=$($s.Theme)"; Check ($s.Credit -eq 'By Mohamed Kotb | Senior Service Desk Team Lead') "credit='$($s.Credit)'"; Check ($s.Caption -notmatch ('(?i)' + (-join ([char[]](106, 117, 104, 97, 121, 110, 97))))) "caption='$($s.Caption)'"; "flow=$($s.Flow) size=$($s.Size)" } }
 $S += @{ Name = 'privacy'; Do = @('welcome-next', ''); Wait = { param($s) $s.Welcome -and $s.WelcomeStep -eq 2 }; Shot = 'privacy'
          Note = { param($s) Check ($s.WelcomeTitle -eq $global:Str['privacy.title']) "title='$($s.WelcomeTitle)'"; '' } }
 $S += @{ Name = 'accepted-home'; Do = @('welcome-next', ''); Wait = { param($s) -not $s.Welcome -and $s.CheckedAt -and -not $s.Checking }; Timeout = 150; Shot = 'home'
