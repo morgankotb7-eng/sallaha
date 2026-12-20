@@ -1,0 +1,650 @@
+{
+ "version": 1,
+ "_readme": "Self-help answers shown before a ticket. IT may edit titles, keywords and steps. Text only: no links or HTML. Each answer: id, title{en,ar}, subjects/symptoms/phrases (matched like vocab intents), steps{en[],ar[]} (max 8 steps, 200 chars each), optional action: 'ticket:<topicId>' or 'playbook:<id>'.",
+ "answers": {
+  "change-password": {
+   "title": {
+    "en": "Change your Windows password",
+    "ar": "تغيير باسورد الويندوز"
+   },
+   "subjects": [
+    "باسورد",
+    "الباسورد",
+    "باس ورد",
+    "كلمة السر",
+    "كلمه السر",
+    "الرقم السري",
+    "password",
+    "pass word"
+   ],
+   "symptoms": [
+    "ازاي",
+    "إزاي",
+    "how",
+    "طريقة",
+    "خطوات",
+    "steps"
+   ],
+   "phrases": [
+    "ازاي اغير الباسورد",
+    "how do i change my password",
+    "change my windows password",
+    "اغير الباسورد بتاع الجهاز"
+   ],
+   "negatives": [
+    "ساب",
+    "sap",
+    "سكسس",
+    "successfactors",
+    "نسيت",
+    "forgot",
+    "اتقفل",
+    "locked",
+    "hcm"
+   ],
+   "steps": {
+    "en": [
+     "Save your work first.",
+     "Press Ctrl + Alt + Delete together.",
+     "Choose \"Change a password\".",
+     "Type your current password, then the new one twice.",
+     "Use at least 8 characters with letters and numbers; don't reuse an old one.",
+     "Press Enter. Outlook and Teams may ask you to sign in again with the new password."
+    ],
+    "ar": [
+     "احفظ شغلك الأول.",
+     "دوس Ctrl + Alt + Delete مع بعض.",
+     "اختار \"Change a password\".",
+     "اكتب الباسورد الحالي، وبعدين الجديد مرتين.",
+     "خليه 8 حروف على الأقل فيه حروف وأرقام، ومايبقاش باسورد قديم.",
+     "دوس Enter. ممكن Outlook وTeams يطلبوا منك تدخل تاني بالباسورد الجديد."
+    ]
+   },
+   "action": "ticket:password"
+  },
+  "password-expiry": {
+   "title": {
+    "en": "When does my password expire?",
+    "ar": "الباسورد بتاعي هيخلص امتى؟"
+   },
+   "subjects": [
+    "باسورد",
+    "الباسورد",
+    "كلمة السر",
+    "password"
+   ],
+   "symptoms": [
+    "امتى",
+    "إمتى",
+    "هيخلص",
+    "expire",
+    "expiry",
+    "expires",
+    "when"
+   ],
+   "phrases": [
+    "الباسورد هيخلص امتى",
+    "when does my password expire",
+    "password expiry"
+   ],
+   "negatives": [],
+   "steps": {
+    "en": [
+     "Sallaha shows the days left on its Home page, under the status at the top.",
+     "It also reminds you once a day during the last 7 days.",
+     "To change it now: press Ctrl + Alt + Delete and choose \"Change a password\"."
+    ],
+    "ar": [
+     "صلّحها بيوريك الأيام الفاضلة في الصفحة الرئيسية، تحت الحالة اللي فوق.",
+     "وبيفكّرك مرة كل يوم في آخر 7 أيام.",
+     "عشان تغيّره دلوقتي: دوس Ctrl + Alt + Delete واختار \"Change a password\"."
+    ]
+   },
+   "action": ""
+  },
+  "signature": {
+   "title": {
+    "en": "Add an email signature in Outlook",
+    "ar": "عمل توقيع (signature) في الأوتلوك"
+   },
+   "subjects": [
+    "توقيع",
+    "التوقيع",
+    "سيجنتشر",
+    "signature",
+    "سجنتشر"
+   ],
+   "symptoms": [
+    "ازاي",
+    "اعمل",
+    "اضيف",
+    "how",
+    "add",
+    "create"
+   ],
+   "phrases": [
+    "ازاي اعمل توقيع",
+    "add an email signature",
+    "email signature"
+   ],
+   "negatives": [],
+   "steps": {
+    "en": [
+     "Classic Outlook: File > Options > Mail > Signatures.",
+     "New Outlook: Settings (gear) > Account > Signatures.",
+     "Click New, give it a name and type your signature.",
+     "Choose it for New messages and Replies/forwards.",
+     "Click OK or Save."
+    ],
+    "ar": [
+     "الأوتلوك القديم: File ثم Options ثم Mail ثم Signatures.",
+     "الأوتلوك الجديد: الترس (Settings) ثم Account ثم Signatures.",
+     "دوس New وسمّيه واكتب التوقيع بتاعك.",
+     "اختاره للرسايل الجديدة والردود.",
+     "دوس OK أو Save."
+    ]
+   },
+   "action": ""
+  },
+  "out-of-office": {
+   "title": {
+    "en": "Set an automatic reply (Out of Office)",
+    "ar": "عمل رد تلقائي (Out of Office)"
+   },
+   "subjects": [
+    "رد تلقائي",
+    "اوت اوف اوفيس",
+    "out of office",
+    "automatic reply",
+    "auto reply",
+    "اجازة",
+    "أجازة"
+   ],
+   "symptoms": [
+    "ازاي",
+    "اعمل",
+    "set",
+    "how",
+    "turn on"
+   ],
+   "phrases": [
+    "رد تلقائي اني اجازة",
+    "set out of office",
+    "out of office reply",
+    "automatic replies"
+   ],
+   "negatives": [],
+   "steps": {
+    "en": [
+     "Classic Outlook: File > Automatic Replies.",
+     "New Outlook: Settings > Account > Automatic replies.",
+     "Turn on \"Send automatic replies\".",
+     "Optional: set the start and end time.",
+     "Write the message (one for people inside the company, one for outside) and click OK/Save."
+    ],
+    "ar": [
+     "الأوتلوك القديم: File ثم Automatic Replies.",
+     "الأوتلوك الجديد: Settings ثم Account ثم Automatic replies.",
+     "فعّل \"Send automatic replies\".",
+     "لو عايز حدّد وقت البداية والنهاية.",
+     "اكتب الرسالة (واحدة للي جوّه الشركة وواحدة للي برّه) ودوس OK أو Save."
+    ]
+   },
+   "action": ""
+  },
+  "camera-mic": {
+   "title": {
+    "en": "Teams can't use the camera or microphone",
+    "ar": "التيمز مش شايف الكاميرا أو المايك"
+   },
+   "subjects": [
+    "كاميرا",
+    "الكاميرا",
+    "مايك",
+    "المايك",
+    "ميكروفون",
+    "camera",
+    "microphone",
+    "mic",
+    "webcam"
+   ],
+   "symptoms": [
+    "مش شغالة",
+    "مش شغال",
+    "مش شايف",
+    "مش ظاهر",
+    "not working",
+    "can't find",
+    "cannot find",
+    "not detected",
+    "blocked"
+   ],
+   "phrases": [
+    "الكاميرا مش شغالة في التيمز",
+    "teams can't find my microphone",
+    "camera not working in teams"
+   ],
+   "negatives": [],
+   "steps": {
+    "en": [
+     "Close other apps that may use the camera (Zoom, browser tabs).",
+     "Windows Settings > Privacy & security > Camera: turn on \"Let apps access your camera\".",
+     "Do the same under Microphone.",
+     "In Teams: Settings > Devices, pick the right camera and microphone.",
+     "If it is a USB device, unplug it and plug it into another port.",
+     "Still not working? Use \"Send to IT\" below."
+    ],
+    "ar": [
+     "اقفل أي برنامج تاني ممكن يكون ماسك الكاميرا (Zoom أو صفحات في البراوزر).",
+     "Settings في الويندوز ثم Privacy & security ثم Camera: فعّل \"Let apps access your camera\".",
+     "اعمل نفس الحاجة في Microphone.",
+     "في التيمز: Settings ثم Devices، واختار الكاميرا والمايك الصح.",
+     "لو الجهاز USB، شيله ودخّله في فتحة تانية.",
+     "لسه مش شغال؟ دوس \"Send to IT\" تحت."
+    ]
+   },
+   "action": "ticket:hardware"
+  },
+  "follow-me": {
+   "title": {
+    "en": "Print to the Follow-Me printer",
+    "ar": "الطباعة على طابعة الـ Follow-Me"
+   },
+   "subjects": [
+    "فولو مي",
+    "فلو مي",
+    "الفولو مي",
+    "follow me",
+    "follow-me",
+    "followme"
+   ],
+   "symptoms": [
+    "ازاي",
+    "اطبع",
+    "how",
+    "print",
+    "release",
+    "اضيف",
+    "ضيف",
+    "add",
+    "connect",
+    "مش لاقي",
+    "missing"
+   ],
+   "phrases": [
+    "ازاي اطبع على الفولو مي",
+    "how to print follow me",
+    "عايز اضيف طابعة الفولو مي",
+    "connect me to the follow me printer",
+    "add the follow me printer"
+   ],
+   "negatives": [],
+   "steps": {
+    "en": [
+     "Print as usual and choose \"Xerox Follow-Me\".",
+     "Walk to any Follow-Me printer.",
+     "Tap your card or log in on the printer screen.",
+     "Choose your document and press Print.",
+     "Not in your printer list? Press the button below to ask IT to add it."
+    ],
+    "ar": [
+     "اطبع عادي واختار \"Xerox Follow-Me\".",
+     "روح لأي طابعة Follow-Me.",
+     "اعمل tap بالكارت أو ادخل من شاشة الطابعة.",
+     "اختار الملف بتاعك ودوس Print.",
+     "مش لاقيها في الطابعات؟ دوس الزرار تحت والـ IT يضيفهالك."
+    ]
+   },
+   "action": "ticket:printer-setup"
+  },
+  "free-space": {
+   "title": {
+    "en": "Free up disk space safely",
+    "ar": "تفضية مساحة على الهارد بأمان"
+   },
+   "subjects": [
+    "مساحة",
+    "المساحة",
+    "الهارد",
+    "space",
+    "disk",
+    "storage"
+   ],
+   "symptoms": [
+    "ازاي",
+    "افضي",
+    "أفضي",
+    "how",
+    "free up",
+    "clean"
+   ],
+   "phrases": [
+    "ازاي افضي مساحة",
+    "how to free up space"
+   ],
+   "negatives": [
+    "داونلود",
+    "downloads",
+    "مليان",
+    "full"
+   ],
+   "steps": {
+    "en": [
+     "Use the Disk space tile: Sallaha removes old temporary files safely.",
+     "Ask Sallaha \"clean my downloads\" to move old installers and zip files to the Recycle Bin.",
+     "Empty the Recycle Bin when you are sure you don't need them.",
+     "Keep work files in OneDrive; right-click old folders > \"Free up space\" to keep them in the cloud only."
+    ],
+    "ar": [
+     "دوس Disk space: صلّحها بيمسح الملفات المؤقتة القديمة بأمان.",
+     "قول لصلّحها \"نضّف الداونلودز\" وهو ينقل الـ installers والـ zip القديمة للـ Recycle Bin.",
+     "فضّي الـ Recycle Bin لما تتأكد إنك مش محتاجهم.",
+     "خلي ملفات الشغل على OneDrive؛ كليك يمين على الفولدرات القديمة ثم \"Free up space\" فتفضل على الـ cloud بس."
+    ]
+   },
+   "action": "playbook:downloads.cleanup"
+  },
+  "request-software": {
+   "title": {
+    "en": "Request new software",
+    "ar": "طلب برنامج جديد"
+   },
+   "subjects": [
+    "برنامج",
+    "البرنامج",
+    "software",
+    "app",
+    "application",
+    "تطبيق"
+   ],
+   "symptoms": [
+    "ازاي اطلب",
+    "how do i request",
+    "how to request"
+   ],
+   "phrases": [
+    "ازاي اطلب برنامج",
+    "how do i request software"
+   ],
+   "negatives": [],
+   "steps": {
+    "en": [
+     "Software is installed by IT (it needs admin rights).",
+     "Use \"New request\" > New software, type the name and why you need it.",
+     "Your manager's approval may be needed for licensed software."
+    ],
+    "ar": [
+     "البرامج بيسطّبها الـ IT (محتاجة admin).",
+     "دوس \"New request\" ثم New software، واكتب اسم البرنامج ومحتاجه ليه.",
+     "البرامج اللي بـ license ممكن تحتاج موافقة مديرك."
+    ]
+   },
+   "action": "ticket:new-software"
+  },
+  "wifi-connect": {
+   "title": {
+    "en": "Connect to Wi-Fi",
+    "ar": "الاتصال بالواي فاي"
+   },
+   "subjects": [
+    "واي فاي",
+    "الواي فاي",
+    "wifi",
+    "wi-fi",
+    "wireless"
+   ],
+   "symptoms": [
+    "ازاي",
+    "اربط",
+    "اتصل",
+    "اوصل",
+    "how",
+    "connect",
+    "join"
+   ],
+   "phrases": [
+    "ازاي اتصل بالواي فاي",
+    "ازاي اربط الجهاز بالواي فاي",
+    "how do i connect to wifi",
+    "connect to wi-fi"
+   ],
+   "negatives": [
+    "مش شغال",
+    "مقطوع",
+    "فاصل",
+    "slow",
+    "not working",
+    "down",
+    "بطيء"
+   ],
+   "steps": {
+    "en": [
+     "Click the network icon at the bottom right of the screen.",
+     "Choose the company Wi-Fi network and click Connect.",
+     "Sign in with your Windows user name and password if it asks.",
+     "Still not connecting? Use \"Send to IT\" below."
+    ],
+    "ar": [
+     "دوس على أيقونة الشبكة تحت على اليمين.",
+     "اختار شبكة الواي فاي بتاعة الشركة ودوس Connect.",
+     "ادخل بيوزر وباسورد الويندوز لو طلبهم.",
+     "لسه مش بيتوصل؟ دوس \"Send to IT\" تحت."
+    ]
+   },
+   "action": "ticket:network"
+  },
+  "screenshot": {
+   "title": {
+    "en": "Take a screenshot",
+    "ar": "عمل screenshot للشاشة"
+   },
+   "subjects": [
+    "screenshot",
+    "سكرين شوت",
+    "سكرينشوت",
+    "لقطه شاشه",
+    "لقطة شاشة",
+    "لقطة الشاشة",
+    "سكرين"
+   ],
+   "symptoms": [
+    "ازاي",
+    "اعمل",
+    "اصور",
+    "how",
+    "take",
+    "capture"
+   ],
+   "phrases": [
+    "ازاي اعمل screenshot",
+    "how do i take a screenshot",
+    "how to take a screenshot",
+    "ازاي اصور الشاشة"
+   ],
+   "negatives": [],
+   "steps": {
+    "en": [
+     "Press the Windows key + Shift + S together.",
+     "Drag to choose the area you want.",
+     "It is copied: paste it with Ctrl + V into your email, Teams or a ticket.",
+     "Tip: a screenshot of the error message helps IT the most."
+    ],
+    "ar": [
+     "دوس مفتاح Windows + Shift + S مع بعض.",
+     "اسحب على الحتة اللي عايزها.",
+     "اتنسخت: الصقها بـ Ctrl + V في الإيميل أو التيمز أو التيكت.",
+     "نصيحة: صورة رسالة الخطأ هي أكتر حاجة بتساعد الـ IT."
+    ]
+   }
+  },
+  "mobile-email": {
+   "title": {
+    "en": "Set up work e-mail on your phone",
+    "ar": "ضبط الإيميل على الموبايل"
+   },
+   "subjects": [
+    "الايميل",
+    "ايميل",
+    "email",
+    "mail",
+    "outlook",
+    "الاوتلوك"
+   ],
+   "symptoms": [
+    "موبايل",
+    "موبايلي",
+    "الموبايل",
+    "تليفوني",
+    "phone",
+    "mobile",
+    "iphone",
+    "android"
+   ],
+   "phrases": [
+    "ازاي اضيف الايميل على الموبايل",
+    "ازاي اظبط الايميل على موبايلي",
+    "email on my phone",
+    "set up email on phone",
+    "add my email to my phone"
+   ],
+   "negatives": [
+    "مش شغال",
+    "مش بيوصل",
+    "not working",
+    "كود",
+    "code"
+   ],
+   "steps": {
+    "en": [
+     "Install the Outlook app from the App Store or Google Play.",
+     "Open it and choose Add account.",
+     "Type your work e-mail address and continue.",
+     "Sign in with your password and approve the sign-in code if it asks.",
+     "If a security prompt asks to manage the device, follow it; if it is blocked, use \"Send to IT\" below."
+    ],
+    "ar": [
+     "نزّل تطبيق Outlook من App Store أو Google Play.",
+     "افتحه واختار Add account.",
+     "اكتب إيميل الشغل بتاعك وكمّل.",
+     "ادخل بالباسورد ووافق على كود الدخول لو طلبه.",
+     "لو طلب إعدادات أمان للجهاز اتبعها؛ ولو اتمنع استخدم \"Send to IT\" تحت."
+    ]
+   }
+  },
+  "authenticator-setup": {
+   "title": {
+    "en": "Set up the Authenticator app",
+    "ar": "ضبط تطبيق Authenticator"
+   },
+   "subjects": [
+    "authenticator",
+    "اوثنتيكيتور",
+    "الاوثنتيكيتور",
+    "اوثنتكيتور",
+    "mfa",
+    "2fa"
+   ],
+   "symptoms": [
+    "ازاي",
+    "اضيف",
+    "اظبط",
+    "اسطب",
+    "نزل",
+    "how",
+    "install",
+    "set up",
+    "setup",
+    "add"
+   ],
+   "phrases": [
+    "ازاي اظبط authenticator",
+    "how do i install the authenticator app",
+    "set up authenticator",
+    "اظبط الاوثنتيكيتور",
+    "ازاي اضيف الاوثنتيكيتور"
+   ],
+   "negatives": [
+    "مش جايلي",
+    "ضاع",
+    "اتسرق",
+    "lost",
+    "stolen",
+    "reset"
+   ],
+   "steps": {
+    "en": [
+     "Install Microsoft Authenticator from the App Store or Google Play.",
+     "On your computer open the My Security Info page of your work account.",
+     "Choose Add sign-in method, then Authenticator app.",
+     "Scan the QR code with the app and approve the test sign-in.",
+     "Lost or changed your phone and cannot sign in? Use \"Send to IT\" below."
+    ],
+    "ar": [
+     "نزّل Microsoft Authenticator من App Store أو Google Play.",
+     "على الكمبيوتر افتح صفحة My Security Info بتاعة حساب الشغل.",
+     "اختار Add sign-in method ثم Authenticator app.",
+     "اعمل scan للـ QR code بالتطبيق ووافق على تسجيل الدخول التجريبي.",
+     "ضاع الموبايل أو اتغير ومش قادر تدخل؟ دوس \"Send to IT\" تحت."
+    ]
+   },
+   "action": "ticket:mfa"
+  },
+  "spot-phishing": {
+   "title": {
+    "en": "How to spot a suspicious e-mail",
+    "ar": "إزاي تعرف إن الإيميل مشبوه"
+   },
+   "subjects": [
+    "phishing",
+    "فيشنج",
+    "مشبوه",
+    "مشبوهه",
+    "مشبوهة",
+    "suspicious"
+   ],
+   "symptoms": [
+    "ازاي",
+    "اعرف",
+    "علامات",
+    "how",
+    "spot",
+    "recognize",
+    "identify",
+    "know"
+   ],
+   "phrases": [
+    "ازاي اعرف ان الايميل phishing",
+    "how to spot phishing",
+    "how do i know an email is fake",
+    "علامات الايميل المشبوه"
+   ],
+   "negatives": [
+    "ضغطت",
+    "فتحت",
+    "clicked",
+    "opened",
+    "وصلني",
+    "received",
+    "report",
+    "ابلغ"
+   ],
+   "steps": {
+    "en": [
+     "Check the sender address, not just the name. Look for small spelling changes.",
+     "Be careful with urgent threats such as \"your account will be closed\" or surprise prizes.",
+     "Hover over a link without clicking: the real address shows. Do not open it if it looks odd.",
+     "Never type your password after clicking a link in an e-mail.",
+     "Not sure? Do not click. Use \"Send to IT\" below to report it."
+    ],
+    "ar": [
+     "بُص على عنوان المرسل مش الاسم بس. دوّر على تغيير صغير في الإملاء.",
+     "خلّي بالك من التهديد المستعجل زي \"حسابك هيتقفل\" أو الجوايز المفاجئة.",
+     "حط الماوس على اللينك من غير ما تضغط: العنوان الحقيقي بيظهر. ما تفتحوش لو شكله غريب.",
+     "ما تكتبش الباسورد بعد ما تضغط على لينك في إيميل.",
+     "مش متأكد؟ ما تضغطش. دوس \"Send to IT\" تحت وبلّغ."
+    ]
+   },
+   "action": "ticket:phishing"
+  }
+ }
+}

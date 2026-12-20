@@ -1,0 +1,178 @@
+[
+ {
+  "text": "لو سمحت محتاج ريست للباسورد بتاع الايميل",
+  "expect": "ticket:password"
+ },
+ {
+  "text": "my account got locked after typing the password wrong",
+  "expect": "ticket:password"
+ },
+ {
+  "text": "باسورد السكسس فاكتور مش شغال",
+  "expect": "ticket:password"
+ },
+ {
+  "text": "عايز طابعة الدور التالت تتعرف على جهازي",
+  "expect": "ticket:printer-setup"
+ },
+ {
+  "text": "please install the printer driver for me",
+  "expect": "ticket:printer-setup"
+ },
+ {
+  "text": "الحبر خلص في الطابعة",
+  "expect": "ticket:printer-problem"
+ },
+ {
+  "text": "عايز برنامج فيزيو",
+  "expect": "ticket:new-software"
+ },
+ {
+  "text": "can I get adobe acrobat pro",
+  "expect": "ticket:new-software"
+ },
+ {
+  "text": "الشاحن بتاع اللابتوب باظ",
+  "expect": "ticket:hardware"
+ },
+ {
+  "text": "محتاج سماعة جديدة للاجتماعات",
+  "expect": "ticket:new-hardware"
+ },
+ {
+  "text": "powerpoint crashes when I open my file",
+  "expect": "ticket:office"
+ },
+ {
+  "text": "الوورد بيطلع ايرور",
+  "expect": "ticket:office"
+ },
+ {
+  "text": "عايز اعمل اوت اوف اوفيس",
+  "expect": "howto:out-of-office"
+ },
+ {
+  "text": "where do I change my email signature",
+  "expect": "howto:signature"
+ },
+ {
+  "text": "المايك مش شغال في الكول",
+  "expect": "howto:camera-mic"
+ },
+ {
+  "text": "الميل بتاعي قرب يتملي",
+  "expect": "playbook:outlook.mailbox"
+ },
+ {
+  "text": "I need access to the finance share",
+  "expect": "ticket:share-access"
+ },
+ {
+  "text": "الجهاز عمل شاشة زرقا الصبح",
+  "expect": "ticket:windows"
+ },
+ {
+  "text": "open a request for IT please",
+  "expect": "ticket:other"
+ },
+ {
+  "text": "downloads folder taking too much space",
+  "expect": "playbook:downloads.cleanup"
+ },
+ {
+  "text": "وصلني ايميل غريب بيقولي حسابك هيتقفل دوس على اللينك",
+  "expect": "ticket:phishing"
+ },
+ {
+  "text": "I think this email is a phishing attempt, how do I report it",
+  "expect": "ticket:phishing"
+ },
+ {
+  "text": "محتاج صلاحية على transaction في الساب",
+  "expect": "ticket:sap-access"
+ },
+ {
+  "text": "I need a new role in SAP for my job",
+  "expect": "ticket:sap-access"
+ },
+ {
+  "text": "الـ VPN مش بيتوصل من البيت",
+  "expect": "ticket:vpn"
+ },
+ {
+  "text": "I can't connect to VPN while working remotely",
+  "expect": "ticket:vpn"
+ },
+ {
+  "text": "غيرت موبايلي ومش قادر ادخل بالـ authenticator",
+  "expect": "ticket:mfa"
+ },
+ {
+  "text": "verification code never arrives when I sign in",
+  "expect": "ticket:mfa"
+ },
+ {
+  "text": "عايز اتضاف على الشيرد ميل بتاع المبيعات",
+  "expect": "ticket:shared-mailbox"
+ },
+ {
+  "text": "please add me to the distribution list of finance",
+  "expect": "ticket:shared-mailbox"
+ },
+ {
+  "text": "عندنا موظف جديد هيستلم الاسبوع الجاي محتاج جهاز وايميل",
+  "expect": "ticket:new-joiner"
+ },
+ {
+  "text": "an employee is leaving, disable his accounts",
+  "expect": "ticket:new-joiner"
+ },
+ {
+  "text": "البروجكتور في اوضة الاجتماعات مفيهوش صورة",
+  "expect": "ticket:meeting-room"
+ },
+ {
+  "text": "the meeting room screen shows no signal",
+  "expect": "ticket:meeting-room"
+ },
+ {
+  "text": "السكانر بتاع الدور مش بيبعت للايميل",
+  "expect": "ticket:phone-scanner"
+ },
+ {
+  "text": "my desk phone has no dial tone",
+  "expect": "ticket:phone-scanner"
+ },
+ {
+  "text": "محتاج صلاحية على تقرير باور بي اي",
+  "expect": "ticket:sharepoint-access"
+ },
+ {
+  "text": "I need access to a SharePoint site for my team",
+  "expect": "ticket:sharepoint-access"
+ },
+ {
+  "text": "الموقع ده محجوب وانا محتاجه للشغل",
+  "expect": "ticket:website-unblock"
+ },
+ {
+  "text": "please unblock this website for work purposes",
+  "expect": "ticket:website-unblock"
+ },
+ {
+  "text": "ازاي اربط الجهاز بالواي فاي",
+  "expect": "howto:wifi-connect"
+ },
+ {
+  "text": "how do I take a screenshot of my screen",
+  "expect": "howto:screenshot"
+ },
+ {
+  "text": "ازاي اضيف الايميل على الموبايل",
+  "expect": "howto:mobile-email"
+ },
+ {
+  "text": "how do I install the authenticator app on my new phone",
+  "expect": "howto:authenticator-setup"
+ }
+]

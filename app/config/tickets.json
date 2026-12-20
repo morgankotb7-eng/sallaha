@@ -1,0 +1,1748 @@
+{
+ "version": 1,
+ "_readme": "Smart-ticket topics. IT may edit titles, keywords and the SDP names. The subject tag [SAL-T:<id>] is what the SDP business rule matches (docs/SDP-SETUP.md). Field types: choice, digits, ipv4, text. Matching works like vocab intents (subjects +3, symptoms +2, phrases +4, negatives -3).",
+ "topics": {
+  "password": {
+   "title": {
+    "en": "Password change / reset",
+    "ar": "تغيير أو استرجاع باسورد"
+   },
+   "sdpCategory": "IT Operation",
+   "sdpSubcategory": "user request",
+   "fields": [
+    {
+     "id": "system",
+     "type": "choice",
+     "required": true,
+     "label": {
+      "en": "Which system?",
+      "ar": "أنهي سيستم؟"
+     },
+     "choices": [
+      {
+       "value": "Windows",
+       "aliases": [
+        "ويندوز",
+        "الويندوز",
+        "الجهاز",
+        "الكمبيوتر",
+        "windows",
+        "pc",
+        "laptop",
+        "login",
+        "اللوجين"
+       ],
+       "sdpItem": "User Account Password Issue"
+      },
+      {
+       "value": "Email",
+       "aliases": [
+        "ايميل",
+        "الايميل",
+        "الميل",
+        "الاوتلوك",
+        "email",
+        "mail",
+        "outlook"
+       ],
+       "sdpItem": "User Account Password Issue"
+      },
+      {
+       "value": "SAP ERP",
+       "aliases": [
+        "ساب",
+        "الساب",
+        "sap",
+        "erp",
+        "sap erp",
+        "ساب erp"
+       ],
+       "weak": true,
+       "sdpItem": "SAP (Application Production) Reset password"
+      },
+      {
+       "value": "SAP HCM",
+       "aliases": [
+        "hcm",
+        "sap hcm",
+        "ساب hcm",
+        "اتش سي ام",
+        "سكسس",
+        "السكسس",
+        "سكسس فاكتور",
+        "successfactors",
+        "success factor",
+        "successfactor",
+        "s.f",
+        "sf",
+        "المأموريات",
+        "الماموريات",
+        "الاجازات",
+        "الأجازات",
+        "الاجازات والمأموريات",
+        "نظام الاجازات",
+        "hr system"
+       ],
+       "sdpItem": "SAP Success Factors"
+      },
+      {
+       "value": "Other",
+       "aliases": []
+      }
+     ]
+    },
+    {
+     "id": "employeeCode",
+     "type": "digits",
+     "required": false,
+     "max": 8,
+     "label": {
+      "en": "Employee code (optional)",
+      "ar": "كود الموظف (اختياري)"
+     }
+    }
+   ],
+   "subjects": [
+    "باسورد",
+    "الباسورد",
+    "باس ورد",
+    "باسوورد",
+    "كلمة السر",
+    "كلمه السر",
+    "كلمة المرور",
+    "الرقم السري",
+    "رقم سري",
+    "password",
+    "pass",
+    "passcode",
+    "account",
+    "الاكونت",
+    "اكونت"
+   ],
+   "symptoms": [
+    "تغيير",
+    "تغير",
+    "اغير",
+    "نسيت",
+    "اتقفل",
+    "مقفول",
+    "reset",
+    "change",
+    "forgot",
+    "locked",
+    "expired",
+    "جديد",
+    "new",
+    "ريست",
+    "ريسيت",
+    "مش شغال",
+    "مش بيفتح",
+    "غلط",
+    "wrong",
+    "not working",
+    "doesn't work",
+    "expired",
+    "انتهى"
+   ],
+   "phrases": [
+    "تغيير باسورد",
+    "تغير باسورد",
+    "باسورد الساب",
+    "نسيت الباسورد",
+    "reset my password",
+    "forgot my password",
+    "account locked",
+    "الاكونت اتقفل"
+   ],
+   "negatives": [
+    "ازاي",
+    "إزاي",
+    "how do i",
+    "how to",
+    "امتى",
+    "when",
+    "create",
+    "انشاء",
+    "إنشاء",
+    "new user",
+    "يوزر جديد"
+   ],
+   "sdpItem": "User Account Password Issue"
+  },
+  "email": {
+   "title": {
+    "en": "Email problem",
+    "ar": "مشكلة في الإيميل"
+   },
+   "sdpCategory": "IT Operation",
+   "sdpSubcategory": "Email Issue",
+   "fields": [],
+   "subjects": [
+    "ايميل",
+    "الايميل",
+    "الميل",
+    "ميل",
+    "email",
+    "mail",
+    "mailbox",
+    "outlook",
+    "اوتلوك",
+    "الاوتلوك"
+   ],
+   "symptoms": [
+    "مش بيوصل",
+    "مش بيبعت",
+    "bounce",
+    "rejected",
+    "undeliverable",
+    "مرفوض",
+    "خارج مصر",
+    "outside"
+   ],
+   "phrases": [
+    "الميل مش بيوصل لبرة",
+    "email bounced",
+    "access email outside egypt"
+   ],
+   "negatives": [
+    "مليان",
+    "full",
+    "ارشيف",
+    "archive",
+    "توقيع",
+    "signature",
+    "رد تلقائي",
+    "out of office",
+    "باسورد",
+    "password"
+   ],
+   "sdpItem": "issue in E-mail"
+  },
+  "office": {
+   "title": {
+    "en": "Office / Teams application problem",
+    "ar": "مشكلة في برامج أوفيس أو التيمز"
+   },
+   "sdpCategory": "IT Operation",
+   "sdpSubcategory": "Microsoft APPs Issues",
+   "fields": [],
+   "subjects": [
+    "اكسيل",
+    "الاكسيل",
+    "اكسل",
+    "وورد",
+    "الوورد",
+    "باوربوينت",
+    "excel",
+    "word",
+    "powerpoint",
+    "office",
+    "اوفيس",
+    "onenote",
+    "power bi",
+    "باور بي اي"
+   ],
+   "symptoms": [
+    "بيقفل",
+    "بيقفل لوحده",
+    "مش بيفتح",
+    "واقف",
+    "crash",
+    "crashes",
+    "crashing",
+    "not opening",
+    "error",
+    "ايرور"
+   ],
+   "phrases": [
+    "الاكسيل بيقفل",
+    "word keeps crashing",
+    "excel not responding",
+    "powerpoint crashes",
+    "excel crashes",
+    "word crashes",
+    "outlook crashes",
+    "الباوربوينت بيقفل",
+    "الوورد بيقفل"
+   ],
+   "negatives": [
+    "اطلب",
+    "request",
+    "install",
+    "سطب",
+    "محتاج"
+   ],
+   "sdpItem": "Issue in Office"
+  },
+  "network": {
+   "title": {
+    "en": "Network / internet problem",
+    "ar": "مشكلة في الشبكة أو النت"
+   },
+   "sdpCategory": "IT Operation",
+   "sdpSubcategory": "Internal Network Issues",
+   "fields": [],
+   "subjects": [
+    "نت",
+    "النت",
+    "الانترنت",
+    "شبكة",
+    "الشبكة",
+    "واي فاي",
+    "الواي فاي",
+    "wifi",
+    "wi-fi",
+    "network",
+    "internet",
+    "vpn"
+   ],
+   "symptoms": [
+    "فاصل",
+    "مقطوع",
+    "بطيء",
+    "down",
+    "slow",
+    "no internet",
+    "disconnected"
+   ],
+   "phrases": [
+    "النت فاصل في المكتب كله",
+    "network down in the office"
+   ],
+   "negatives": []
+  },
+  "printer-problem": {
+   "title": {
+    "en": "Printer hardware problem",
+    "ar": "عطل في الطابعة"
+   },
+   "sdpCategory": "Technical Support",
+   "sdpSubcategory": "Issue in Printer HW",
+   "fields": [],
+   "subjects": [
+    "طابعة",
+    "الطابعة",
+    "طابعه",
+    "الطابعه",
+    "برينتر",
+    "البرينتر",
+    "printer"
+   ],
+   "symptoms": [
+    "ورق",
+    "الورق",
+    "مقطوع",
+    "حبر",
+    "الحبر",
+    "صوت",
+    "عطل",
+    "jam",
+    "paper",
+    "toner",
+    "noise",
+    "broken",
+    "streaks",
+    "خطوط"
+   ],
+   "phrases": [
+    "الطابعة بتطلع الورق مقطوع",
+    "paper jam",
+    "printer is broken"
+   ],
+   "negatives": [
+    "اعرّف",
+    "اعرف",
+    "تعريف",
+    "اضيف",
+    "install",
+    "add",
+    "setup",
+    "set up",
+    "فولو مي",
+    "follow me"
+   ],
+   "sdpItem": "Issue in Printer HW"
+  },
+  "printer-setup": {
+   "title": {
+    "en": "Install / add a printer",
+    "ar": "تعريف طابعة"
+   },
+   "sdpCategory": "Technical Support",
+   "sdpSubcategory": "Issue in PC Software",
+   "fields": [
+    {
+     "id": "ip",
+     "type": "ipv4",
+     "required": false,
+     "label": {
+      "en": "Printer IP address (if you know it)",
+      "ar": "الـ IP بتاع الطابعة (لو تعرفه)"
+     }
+    },
+    {
+     "id": "location",
+     "type": "text",
+     "required": false,
+     "max": 60,
+     "label": {
+      "en": "Where is the printer?",
+      "ar": "الطابعة فين؟"
+     }
+    }
+   ],
+   "subjects": [
+    "طابعة",
+    "الطابعة",
+    "طابعه",
+    "برينتر",
+    "printer",
+    "driver",
+    "درايفر"
+   ],
+   "symptoms": [
+    "اعرّف",
+    "اعرف",
+    "أعرّف",
+    "تعريف",
+    "اضيف",
+    "install",
+    "installed",
+    "add",
+    "setup",
+    "set up",
+    "new printer",
+    "تتعرف",
+    "يتعرف",
+    "تعريفها",
+    "اتعرف",
+    "recognize",
+    "detect",
+    "configure"
+   ],
+   "phrases": [
+    "عايز أعرّف طابعة",
+    "تعريف الطابعة",
+    "install a printer",
+    "new printer installed",
+    "driver printer"
+   ],
+   "negatives": [
+    "فولو مي",
+    "فلو مي",
+    "follow me",
+    "follow-me"
+   ],
+   "sdpItem": "issue printer"
+  },
+  "software-problem": {
+   "title": {
+    "en": "Program not working",
+    "ar": "برنامج مش شغال"
+   },
+   "sdpCategory": "Technical Support",
+   "sdpSubcategory": "Issue in PC Software",
+   "fields": [
+    {
+     "id": "name",
+     "type": "text",
+     "required": false,
+     "max": 60,
+     "label": {
+      "en": "Which program?",
+      "ar": "أنهي برنامج؟"
+     }
+    }
+   ],
+   "subjects": [
+    "برنامج",
+    "البرنامج",
+    "program",
+    "software",
+    "app",
+    "application"
+   ],
+   "symptoms": [
+    "مش شغال",
+    "مش بيفتح",
+    "بيقفل",
+    "error",
+    "not working",
+    "crash",
+    "ايرور"
+   ],
+   "phrases": [
+    "البرنامج مش بيفتح",
+    "program not working"
+   ],
+   "negatives": [
+    "محتاج",
+    "عايز",
+    "اطلب",
+    "need",
+    "install",
+    "request",
+    "new"
+   ],
+   "sdpItem": "issue in other Application"
+  },
+  "windows": {
+   "title": {
+    "en": "Windows problem",
+    "ar": "مشكلة في الويندوز"
+   },
+   "sdpCategory": "Technical Support",
+   "sdpSubcategory": "Issue in PC Windows",
+   "fields": [],
+   "subjects": [
+    "ويندوز",
+    "الويندوز",
+    "windows",
+    "الجهاز",
+    "الكمبيوتر",
+    "اللابتوب",
+    "computer",
+    "laptop",
+    "pc"
+   ],
+   "symptoms": [
+    "ريستارت لوحده",
+    "بيعمل ريستارت",
+    "شاشة زرقا",
+    "شاشه زرقاء",
+    "blue screen",
+    "bsod",
+    "restarts",
+    "update",
+    "ابديت",
+    "مش بيقوم",
+    "won't boot"
+   ],
+   "phrases": [
+    "الويندوز بيعمل ريستارت لوحده",
+    "blue screen",
+    "windows update stuck"
+   ],
+   "negatives": [
+    "باسورد",
+    "password",
+    "اتقفل",
+    "locked"
+   ]
+  },
+  "hardware": {
+   "title": {
+    "en": "Hardware problem (screen, keyboard, mouse, laptop)",
+    "ar": "عطل في الجهاز (شاشة، كيبورد، ماوس)"
+   },
+   "sdpCategory": "Technical Support",
+   "sdpSubcategory": "Issue in PC hardware",
+   "fields": [],
+   "subjects": [
+    "شاشة",
+    "الشاشة",
+    "شاشه",
+    "كيبورد",
+    "الكيبورد",
+    "ماوس",
+    "الماوس",
+    "بطارية",
+    "البطارية",
+    "شاحن",
+    "الشاحن",
+    "screen",
+    "monitor",
+    "keyboard",
+    "mouse",
+    "battery",
+    "charger",
+    "camera",
+    "speaker"
+   ],
+   "symptoms": [
+    "فيها خطوط",
+    "خطوط",
+    "مكسور",
+    "مكسورة",
+    "بايظ",
+    "بايظة",
+    "مش شغال",
+    "broken",
+    "lines",
+    "flicker",
+    "dead",
+    "not charging",
+    "باظ",
+    "باظت",
+    "وقع",
+    "واقع",
+    "اتكسر",
+    "اتكسرت",
+    "مش بيشحن"
+   ],
+   "phrases": [
+    "الشاشة فيها خطوط",
+    "keyboard not working",
+    "laptop not charging"
+   ],
+   "negatives": [
+    "جديد",
+    "جديدة",
+    "new",
+    "عايز",
+    "need"
+   ],
+   "sdpItem": "issue in other hardware"
+  },
+  "new-software": {
+   "title": {
+    "en": "New software",
+    "ar": "طلب برنامج جديد"
+   },
+   "sdpCategory": "Service Requests Helpdesk",
+   "sdpSubcategory": "Software Request",
+   "fields": [
+    {
+     "id": "name",
+     "type": "text",
+     "required": true,
+     "max": 60,
+     "label": {
+      "en": "Software name",
+      "ar": "اسم البرنامج"
+     }
+    }
+   ],
+   "subjects": [
+    "برنامج",
+    "البرنامج",
+    "software",
+    "app",
+    "application",
+    "اوتوكاد",
+    "autocad",
+    "power bi",
+    "باور بي اي",
+    "acrobat",
+    "visio",
+    "project"
+   ],
+   "symptoms": [
+    "محتاج",
+    "عايز",
+    "اطلب",
+    "سطب",
+    "تسطيب",
+    "need",
+    "install",
+    "installed",
+    "request",
+    "new",
+    "get",
+    "can i get",
+    "نزل",
+    "نزّل",
+    "download"
+   ],
+   "phrases": [
+    "محتاج برنامج",
+    "I need software",
+    "install software",
+    "need power bi"
+   ],
+   "negatives": [
+    "مش شغال",
+    "بيقفل",
+    "not working",
+    "crash"
+   ],
+   "sdpItem": "Request New Application installation"
+  },
+  "new-hardware": {
+   "title": {
+    "en": "New device (mouse, keyboard, headset, laptop)",
+    "ar": "طلب جهاز جديد (ماوس، كيبورد، سماعة، لابتوب)"
+   },
+   "sdpCategory": "Service Requests Helpdesk",
+   "sdpSubcategory": "Hardware Request",
+   "fields": [
+    {
+     "id": "item",
+     "type": "text",
+     "required": false,
+     "max": 60,
+     "label": {
+      "en": "What do you need?",
+      "ar": "محتاج إيه؟"
+     }
+    }
+   ],
+   "subjects": [
+    "ماوس",
+    "الماوس",
+    "كيبورد",
+    "سماعة",
+    "سماعه",
+    "هيدسيت",
+    "شاشة",
+    "لابتوب",
+    "شاحن",
+    "mouse",
+    "keyboard",
+    "headset",
+    "monitor",
+    "laptop",
+    "charger",
+    "docking",
+    "دوك"
+   ],
+   "symptoms": [
+    "جديد",
+    "جديدة",
+    "محتاج",
+    "عايز",
+    "new",
+    "need",
+    "request",
+    "replace",
+    "تغيير"
+   ],
+   "phrases": [
+    "عايز ماوس جديد",
+    "need a new keyboard",
+    "new laptop"
+   ],
+   "negatives": []
+  },
+  "other": {
+   "title": {
+    "en": "Other request",
+    "ar": "طلب تاني"
+   },
+   "sdpCategory": "Technical Support",
+   "sdpSubcategory": "Inquiry Help",
+   "fields": [],
+   "subjects": [
+    "تيكت",
+    "تكت",
+    "ticket",
+    "طلب",
+    "request"
+   ],
+   "symptoms": [
+    "افتح",
+    "اعمل",
+    "open",
+    "create",
+    "عايز",
+    "محتاج",
+    "need"
+   ],
+   "phrases": [
+    "عايز افتح تيكت",
+    "open a ticket",
+    "create a ticket"
+   ],
+   "negatives": [],
+   "sdpItem": "general Support"
+  },
+  "share-access": {
+   "title": {
+    "en": "Access to a shared folder",
+    "ar": "صلاحية على فولدر مشترك"
+   },
+   "sdpCategory": "Service Requests IT Operation",
+   "sdpSubcategory": "Microsoft APPs",
+   "sdpItem": "Access Shared Folder",
+   "fields": [
+    {
+     "id": "folder",
+     "type": "text",
+     "required": true,
+     "max": 120,
+     "label": {
+      "en": "Folder name or path",
+      "ar": "اسم الفولدر أو المسار"
+     }
+    }
+   ],
+   "subjects": [
+    "فولدر",
+    "الفولدر",
+    "ملف مشترك",
+    "الشير",
+    "شير",
+    "shared folder",
+    "share",
+    "folder",
+    "drive"
+   ],
+   "symptoms": [
+    "صلاحية",
+    "صلاحيه",
+    "access",
+    "permission",
+    "افتح",
+    "دخول",
+    "اضافة",
+    "add me"
+   ],
+   "phrases": [
+    "عايز صلاحية على فولدر",
+    "need access to a shared folder",
+    "access shared folder"
+   ],
+   "negatives": [
+    "مش ظاهر",
+    "اختفى",
+    "missing",
+    "disconnected"
+   ]
+  },
+  "phishing": {
+   "title": {
+    "en": "Suspicious e-mail (phishing)",
+    "ar": "إيميل مشبوه (Phishing)"
+   },
+   "sdpCategory": "Cybersecurity",
+   "sdpSubcategory": "Security Incident / Potential Breach",
+   "sdpItem": "Phishing Email Reporting",
+   "fields": [
+    {
+     "id": "what",
+     "type": "choice",
+     "required": true,
+     "label": {
+      "en": "What happened?",
+      "ar": "إيه اللي حصل؟"
+     },
+     "choices": [
+      {
+       "value": "Received it",
+       "aliases": [
+        "وصلني",
+        "استلمت",
+        "received"
+       ]
+      },
+      {
+       "value": "Clicked a link",
+       "aliases": [
+        "ضغطت",
+        "لينك",
+        "clicked",
+        "link"
+       ]
+      },
+      {
+       "value": "Opened a file",
+       "aliases": [
+        "فتحت",
+        "ملف",
+        "مرفق",
+        "opened",
+        "attachment"
+       ]
+      },
+      {
+       "value": "Typed my password",
+       "aliases": [
+        "كتبت الباسورد",
+        "دخلت الباسورد",
+        "typed",
+        "password"
+       ]
+      }
+     ]
+    }
+   ],
+   "subjects": [
+    "فيشنج",
+    "phishing",
+    "مشبوه",
+    "مشبوهه",
+    "مشبوهة",
+    "suspicious",
+    "scam",
+    "احتيال",
+    "نصب",
+    "spam",
+    "سبام",
+    "fake",
+    "مزور",
+    "مزيف"
+   ],
+   "symptoms": [
+    "وصلني",
+    "وصلتني",
+    "جالي",
+    "جاتلي",
+    "ضغطت",
+    "فتحت",
+    "بلغ",
+    "ابلغ",
+    "report",
+    "received",
+    "clicked",
+    "opened"
+   ],
+   "phrases": [
+    "ايميل مشبوه",
+    "رساله مشبوهه",
+    "ايميل غريب",
+    "رسالة غريبة",
+    "suspicious email",
+    "phishing email",
+    "phishing attempt",
+    "ضغطت علي لينك",
+    "ضغطت على لينك",
+    "clicked a link",
+    "email looks fake",
+    "ايميل مش حقيقي",
+    "ايميل مزور",
+    "لينك غريب"
+   ],
+   "negatives": [
+    "ازاي اعرف",
+    "how to spot",
+    "how do i know",
+    "اعرف ان"
+   ]
+  },
+  "sap-access": {
+   "title": {
+    "en": "SAP access or role",
+    "ar": "صلاحية أو Role على SAP"
+   },
+   "sdpCategory": "Service Requests SAP System",
+   "sdpSubcategory": "Authority request",
+   "sdpItem": "Adding Authority",
+   "fields": [
+    {
+     "id": "system",
+     "type": "choice",
+     "required": true,
+     "label": {
+      "en": "Which system?",
+      "ar": "أنهي سيستم؟"
+     },
+     "choices": [
+      {
+       "value": "SAP ERP",
+       "aliases": [
+        "ساب",
+        "sap",
+        "erp"
+       ]
+      },
+      {
+       "value": "SAP HCM",
+       "aliases": [
+        "hcm",
+        "سكسس",
+        "successfactors"
+       ]
+      },
+      {
+       "value": "Other",
+       "aliases": []
+      }
+     ]
+    },
+    {
+     "id": "what",
+     "type": "text",
+     "required": false,
+     "max": 80,
+     "label": {
+      "en": "Transaction or role (optional)",
+      "ar": "الـ Transaction أو الـ Role (اختياري)"
+     }
+    }
+   ],
+   "subjects": [
+    "ساب",
+    "الساب",
+    "sap",
+    "transaction",
+    "tcode",
+    "t-code",
+    "authorization",
+    "authorisation",
+    "sap role",
+    "sap access"
+   ],
+   "symptoms": [
+    "محتاج",
+    "عايز",
+    "اطلب",
+    "need",
+    "request",
+    "access",
+    "add"
+   ],
+   "phrases": [
+    "صلاحيه علي الساب",
+    "صلاحية على الساب",
+    "صلاحية على ساب",
+    "sap authorization",
+    "sap access",
+    "sap role",
+    "role في الساب",
+    "transaction في الساب",
+    "role in sap",
+    "new role in sap",
+    "access to sap",
+    "اضافة صلاحية ساب",
+    "transaction في ساب",
+    "محتاج صلاحيه في ساب"
+   ],
+   "negatives": [
+    "باسورد",
+    "password",
+    "نسيت",
+    "forgot",
+    "reset",
+    "ريست",
+    "مش بيفتح",
+    "not opening",
+    "error",
+    "ايرور"
+   ]
+  },
+  "vpn": {
+   "title": {
+    "en": "VPN or remote access",
+    "ar": "VPN أو الشغل من بعيد"
+   },
+   "sdpCategory": "IT Operation",
+   "sdpSubcategory": "Security Systems",
+   "sdpItem": "issue in FortiClient Application",
+   "fields": [
+    {
+     "id": "kind",
+     "type": "choice",
+     "required": true,
+     "label": {
+      "en": "What do you need?",
+      "ar": "محتاج إيه؟"
+     },
+     "choices": [
+      {
+       "value": "Cannot connect",
+       "aliases": [
+        "مش بيتوصل",
+        "مش بيوصل",
+        "cannot connect",
+        "can't connect",
+        "fails"
+       ]
+      },
+      {
+       "value": "New VPN access",
+       "aliases": [
+        "اطلب",
+        "جديد",
+        "new",
+        "request"
+       ]
+      },
+      {
+       "value": "Slow or drops",
+       "aliases": [
+        "بيفصل",
+        "بطيء",
+        "slow",
+        "drops",
+        "disconnects"
+       ]
+      }
+     ]
+    }
+   ],
+   "subjects": [
+    "vpn",
+    "في بي ان",
+    "فى بى ان",
+    "فبن",
+    "remote access",
+    "anyconnect",
+    "forticlient",
+    "globalprotect",
+    "wfh",
+    "الشغل من البيت",
+    "الشغل من بعيد",
+    "work from home",
+    "working remotely"
+   ],
+   "symptoms": [
+    "مش بيتوصل",
+    "مش بيوصل",
+    "مش عارف اتصل",
+    "cannot connect",
+    "can't connect",
+    "fails",
+    "بيفصل",
+    "اطلب",
+    "محتاج",
+    "عايز",
+    "request",
+    "need"
+   ],
+   "phrases": [
+    "اتصل بالvpn",
+    "الvpn مش",
+    "vpn مش بيتوصل",
+    "vpn not connecting",
+    "vpn access",
+    "connect to vpn",
+    "الشغل من البيت",
+    "work from home",
+    "working remotely"
+   ],
+   "negatives": [
+    "ازاي",
+    "how do i set up"
+   ]
+  },
+  "mfa": {
+   "title": {
+    "en": "Sign-in code (MFA / Authenticator)",
+    "ar": "كود الدخول (MFA / Authenticator)"
+   },
+   "sdpCategory": "IT Operation",
+   "sdpSubcategory": "user request",
+   "sdpItem": "User Account MFA Issue",
+   "fields": [
+    {
+     "id": "problem",
+     "type": "choice",
+     "required": true,
+     "label": {
+      "en": "What is the problem?",
+      "ar": "إيه المشكلة؟"
+     },
+     "choices": [
+      {
+       "value": "New phone",
+       "aliases": [
+        "موبايل جديد",
+        "غيرت الموبايل",
+        "new phone",
+        "changed phone"
+       ]
+      },
+      {
+       "value": "Lost phone",
+       "aliases": [
+        "ضاع",
+        "اتسرق",
+        "lost",
+        "stolen"
+       ]
+      },
+      {
+       "value": "No code arrives",
+       "aliases": [
+        "مش جايلي",
+        "مش بيوصل",
+        "no code",
+        "never arrives"
+       ]
+      },
+      {
+       "value": "Other",
+       "aliases": []
+      }
+     ]
+    }
+   ],
+   "subjects": [
+    "mfa",
+    "2fa",
+    "authenticator",
+    "اوثنتيكيتور",
+    "الاوثنتيكيتور",
+    "اوثنتكيتور",
+    "كود التحقق",
+    "verification code",
+    "two factor",
+    "المصادقه",
+    "المصادقة",
+    "كود الدخول",
+    "sign in code",
+    "otp"
+   ],
+   "symptoms": [
+    "مش جايلي",
+    "مش بيوصل",
+    "مش بيجي",
+    "غيرت",
+    "اتغير",
+    "ضاع",
+    "اتسرق",
+    "never arrives",
+    "not arriving",
+    "new phone",
+    "lost",
+    "stolen",
+    "changed"
+   ],
+   "phrases": [
+    "كود التحقق",
+    "verification code",
+    "غيرت الموبايل",
+    "موبايل جديد",
+    "new phone",
+    "authenticator",
+    "اوثنتيكيتور",
+    "مش جايلي كود",
+    "code never arrives",
+    "mfa reset"
+   ],
+   "negatives": [
+    "ازاي اضيف",
+    "ازاي اظبط",
+    "how do i install",
+    "how do i set up",
+    "how to set up"
+   ]
+  },
+  "shared-mailbox": {
+   "title": {
+    "en": "Shared mailbox or e-mail group",
+    "ar": "ميل مشترك أو جروب إيميل"
+   },
+   "sdpCategory": "Service Requests IT Operation",
+   "sdpSubcategory": "Email Request",
+   "sdpItem": "Access to shared mailbox",
+   "fields": [
+    {
+     "id": "kind",
+     "type": "choice",
+     "required": true,
+     "label": {
+      "en": "Which one?",
+      "ar": "أنهي واحد؟"
+     },
+     "choices": [
+      {
+       "value": "Shared mailbox",
+       "aliases": [
+        "شيرد ميل",
+        "ميل مشترك",
+        "shared mailbox"
+       ]
+      },
+      {
+       "value": "Distribution list",
+       "aliases": [
+        "جروب",
+        "ديستريبيوشن",
+        "distribution",
+        "group",
+        "dl"
+       ]
+      },
+      {
+       "value": "Other",
+       "aliases": []
+      }
+     ]
+    },
+    {
+     "id": "name",
+     "type": "text",
+     "required": true,
+     "max": 80,
+     "label": {
+      "en": "Name of the mailbox or group",
+      "ar": "اسم الميل أو الجروب"
+     }
+    }
+   ],
+   "subjects": [
+    "شيرد ميل",
+    "ميل مشترك",
+    "ايميل مشترك",
+    "shared mailbox",
+    "distribution list",
+    "ديستريبيوشن",
+    "جروب ايميل",
+    "جروب الايميل",
+    "email group",
+    "mail group"
+   ],
+   "symptoms": [
+    "ضيفوني",
+    "اضافتي",
+    "اتضاف",
+    "add me",
+    "added",
+    "صلاحيه",
+    "صلاحية",
+    "access",
+    "عايز",
+    "محتاج",
+    "please add"
+   ],
+   "phrases": [
+    "شيرد ميل",
+    "ميل مشترك",
+    "shared mailbox",
+    "distribution list",
+    "جروب الايميل",
+    "جروب ايميل",
+    "add me to the group",
+    "add me to the distribution",
+    "ضيفوني على جروب",
+    "email group"
+   ],
+   "negatives": [
+    "مليان",
+    "full",
+    "ارشيف",
+    "archive"
+   ]
+  },
+  "new-joiner": {
+   "title": {
+    "en": "New employee, leaver or transfer",
+    "ar": "موظف جديد أو مغادر أو منقول"
+   },
+   "sdpCategory": "On-Boarding request",
+   "sdpSubcategory": "New Joiner",
+   "sdpItem": "New Joiner Request",
+   "fields": [
+    {
+     "id": "kind",
+     "type": "choice",
+     "required": true,
+     "label": {
+      "en": "What is it?",
+      "ar": "إيه الطلب؟"
+     },
+     "choices": [
+      {
+       "value": "New employee",
+       "aliases": [
+        "موظف جديد",
+        "جديد",
+        "new employee",
+        "new joiner",
+        "joiner",
+        "onboarding",
+        "هيستلم"
+       ]
+      },
+      {
+       "value": "Employee leaving",
+       "aliases": [
+        "سايب",
+        "استقالة",
+        "مغادر",
+        "leaving",
+        "leaver",
+        "resign",
+        "offboarding"
+       ]
+      },
+      {
+       "value": "Transfer",
+       "aliases": [
+        "نقل",
+        "منقول",
+        "transfer",
+        "moved"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "name",
+     "type": "text",
+     "required": true,
+     "max": 60,
+     "label": {
+      "en": "Employee name",
+      "ar": "اسم الموظف"
+     }
+    },
+    {
+     "id": "date",
+     "type": "text",
+     "required": false,
+     "max": 20,
+     "label": {
+      "en": "Date (optional)",
+      "ar": "التاريخ (اختياري)"
+     }
+    }
+   ],
+   "subjects": [
+    "موظف جديد",
+    "new employee",
+    "new joiner",
+    "joiner",
+    "leaver",
+    "onboarding",
+    "offboarding",
+    "استقاله",
+    "استقالة",
+    "تعيين"
+   ],
+   "symptoms": [
+    "جديد",
+    "هيستلم",
+    "سايب",
+    "سايبه",
+    "استقالة",
+    "مغادر",
+    "منقول",
+    "نقل",
+    "leaving",
+    "new",
+    "resigned",
+    "disable",
+    "start",
+    "joins",
+    "accounts"
+   ],
+   "phrases": [
+    "موظف جديد",
+    "موظف سايب",
+    "موظف هيستلم",
+    "new employee",
+    "new joiner",
+    "employee is leaving",
+    "employee leaving",
+    "نقفل حساباته",
+    "disable his accounts",
+    "disable her accounts",
+    "استقالة موظف",
+    "نقل موظف"
+   ],
+   "negatives": [
+    "باسورد",
+    "password"
+   ]
+  },
+  "meeting-room": {
+   "title": {
+    "en": "Meeting room equipment",
+    "ar": "أجهزة غرفة الاجتماعات"
+   },
+   "sdpCategory": "Technical Support",
+   "sdpSubcategory": "Issue in PC hardware",
+   "sdpItem": "issue in other hardware",
+   "fields": [
+    {
+     "id": "room",
+     "type": "text",
+     "required": false,
+     "max": 60,
+     "label": {
+      "en": "Room or floor",
+      "ar": "الغرفة أو الدور"
+     }
+    }
+   ],
+   "subjects": [
+    "بروجكتور",
+    "projector",
+    "غرفة الاجتماعات",
+    "غرفه الاجتماعات",
+    "اوضه الاجتماعات",
+    "اوضة الاجتماعات",
+    "meeting room",
+    "conference room",
+    "شاشه العرض",
+    "شاشة العرض",
+    "سماعه الاجتماعات",
+    "سماعة الاجتماعات",
+    "no signal",
+    "كونفرنس"
+   ],
+   "symptoms": [
+    "مش شغال",
+    "مفيهوش صوره",
+    "مفيهوش صورة",
+    "مفيش صوت",
+    "مفيش صورة",
+    "no sound",
+    "no display",
+    "no signal",
+    "not working",
+    "مش بيعرض",
+    "مش شغاله"
+   ],
+   "phrases": [
+    "البروجكتور",
+    "غرفه الاجتماعات",
+    "غرفة الاجتماعات",
+    "اوضة الاجتماعات",
+    "meeting room",
+    "conference room",
+    "projector",
+    "شاشة العرض",
+    "no signal"
+   ],
+   "negatives": []
+  },
+  "phone-scanner": {
+   "title": {
+    "en": "Desk phone or scanner",
+    "ar": "تليفون المكتب أو السكانر"
+   },
+   "sdpCategory": "Technical Support",
+   "sdpSubcategory": "Issue in PC hardware",
+   "sdpItem": "issue in other hardware",
+   "fields": [
+    {
+     "id": "device",
+     "type": "choice",
+     "required": true,
+     "label": {
+      "en": "Which device?",
+      "ar": "أنهي جهاز؟"
+     },
+     "choices": [
+      {
+       "value": "Desk phone",
+       "aliases": [
+        "تليفون",
+        "تلفون",
+        "phone",
+        "extension",
+        "ip phone"
+       ]
+      },
+      {
+       "value": "Scanner",
+       "aliases": [
+        "سكانر",
+        "scanner",
+        "scan"
+       ]
+      }
+     ]
+    }
+   ],
+   "subjects": [
+    "تليفون",
+    "تلفون",
+    "التليفون",
+    "التلفون",
+    "desk phone",
+    "ip phone",
+    "extension",
+    "سكانر",
+    "السكانر",
+    "scanner",
+    "سكان"
+   ],
+   "symptoms": [
+    "مش شغال",
+    "مش بيبعت",
+    "مفيش",
+    "no dial tone",
+    "not working",
+    "dial tone",
+    "مش بيسكان",
+    "مش شغاله",
+    "عطل",
+    "بايظ"
+   ],
+   "phrases": [
+    "تليفون المكتب",
+    "التليفون بتاع المكتب",
+    "desk phone",
+    "ip phone",
+    "السكانر مش",
+    "scanner not working",
+    "السكانر بتاع",
+    "no dial tone",
+    "scanner"
+   ],
+   "negatives": [
+    "موبايل",
+    "mobile"
+   ]
+  },
+  "sharepoint-access": {
+   "title": {
+    "en": "SharePoint or Power BI access",
+    "ar": "صلاحية على SharePoint أو Power BI"
+   },
+   "sdpCategory": "Service Requests IT Operation",
+   "sdpSubcategory": "Microsoft APPs",
+   "sdpItem": "Access Shared Folder",
+   "fields": [
+    {
+     "id": "system",
+     "type": "choice",
+     "required": true,
+     "label": {
+      "en": "Which one?",
+      "ar": "أنهي واحد؟"
+     },
+     "choices": [
+      {
+       "value": "SharePoint",
+       "aliases": [
+        "شيربوينت",
+        "sharepoint",
+        "site"
+       ]
+      },
+      {
+       "value": "Power BI",
+       "aliases": [
+        "باور بي اي",
+        "بور بي اي",
+        "power bi",
+        "report",
+        "تقرير"
+       ]
+      },
+      {
+       "value": "Other",
+       "aliases": []
+      }
+     ]
+    },
+    {
+     "id": "name",
+     "type": "text",
+     "required": true,
+     "max": 100,
+     "label": {
+      "en": "Site or report name",
+      "ar": "اسم الموقع أو التقرير"
+     }
+    }
+   ],
+   "subjects": [
+    "sharepoint",
+    "شيربوينت",
+    "شير بوينت",
+    "power bi",
+    "باور بي اي",
+    "بور بي اي",
+    "powerbi",
+    "باوربي اي"
+   ],
+   "symptoms": [
+    "صلاحيه",
+    "صلاحية",
+    "access",
+    "permission",
+    "محتاج",
+    "عايز",
+    "اطلب",
+    "need",
+    "request"
+   ],
+   "phrases": [
+    "صلاحية على sharepoint",
+    "صلاحية على شيربوينت",
+    "صلاحية على تقرير",
+    "access to sharepoint",
+    "access to power bi",
+    "access to a power bi",
+    "access to a sharepoint",
+    "power bi access",
+    "sharepoint access",
+    "صلاحية على power bi",
+    "صلاحية على باور بي اي",
+    "access to the power bi"
+   ],
+   "negatives": [
+    "مش بيفتح",
+    "not opening",
+    "error",
+    "ايرور",
+    "slow",
+    "بطيء",
+    "تقيل",
+    "refresh",
+    "بيحمل",
+    "loading"
+   ]
+  },
+  "website-unblock": {
+   "title": {
+    "en": "Unblock a website",
+    "ar": "فتح موقع محجوب"
+   },
+   "sdpCategory": "IT Operation",
+   "sdpSubcategory": "Security Systems",
+   "sdpItem": "Website Blocked Issue",
+   "fields": [
+    {
+     "id": "site",
+     "type": "text",
+     "required": true,
+     "max": 100,
+     "label": {
+      "en": "Website address",
+      "ar": "عنوان الموقع"
+     }
+    }
+   ],
+   "subjects": [
+    "محجوب",
+    "محجوبه",
+    "blocked"
+   ],
+   "symptoms": [
+    "موقع",
+    "الموقع",
+    "website",
+    "site",
+    "للشغل",
+    "for work",
+    "افتح",
+    "open"
+   ],
+   "phrases": [
+    "الموقع محجوب",
+    "موقع محجوب",
+    "website blocked",
+    "site is blocked",
+    "unblock this website",
+    "unblock a website",
+    "unblock website",
+    "افتح الموقع",
+    "الموقع ده محجوب",
+    "مواقع محجوبه"
+   ],
+   "negatives": [
+    "ايميل",
+    "email",
+    "باسورد"
+   ]
+  },
+  "slow-pc": {
+   "title": {
+    "en": "My PC is still slow",
+    "ar": "الجهاز لسه بطيء"
+   },
+   "sdpCategory": "Technical Support",
+   "sdpSubcategory": "Inquiry Help",
+   "sdpItem": "general Support",
+   "fields": [],
+   "subjects": [],
+   "symptoms": [],
+   "phrases": [
+    "الجهاز لسه بطيء",
+    "الجهاز لسه تقيل",
+    "still slow",
+    "pc is still slow",
+    "slow after fix",
+    "بطيء بعد الاصلاح"
+   ],
+   "negatives": []
+  }
+ }
+}

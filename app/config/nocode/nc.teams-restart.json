@@ -1,0 +1,10 @@
+{
+  "_readme": "No-code playbook template. Offered in the IT console when 'office' requests keep coming back; becomes active only when IT approves it (copied to <NoCodePlaybooksPath>\\approved). Allowed steps: closeApp / startApp (apps in KillableProcesses), moveToQuarantine (a folder under %LOCALAPPDATA% or %APPDATA%, undo possible).",
+  "id": "nc.teams-restart",
+  "title": { "en": "Restart Teams", "ar": "اقفل التيمز وافتحه تاني" },
+  "topics": ["office"],
+  "steps": [
+    { "do": "closeApp", "app": "ms-teams" },
+    { "do": "startApp", "app": "ms-teams" }
+  ]
+}

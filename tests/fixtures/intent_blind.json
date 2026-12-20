@@ -1,0 +1,22 @@
+[
+  {"text": "الاوت لوك بيطلب باسورد كل شوية", "expect": "signin"},
+  {"text": "inbox مش بيعمل refresh", "expect": "outlook"},
+  {"text": "مش عارف أدخل الكول على تيمز", "expect": "teams"},
+  {"text": "المايك مش شغال في الاجتماع", "expect": "teams"},
+  {"text": "one drive عامل pending من امبارح", "expect": "onedrive"},
+  {"text": "الشبكة واقعة عندنا في المخزن", "expect": "network"},
+  {"text": "مش قادر أوصل للسيستم خالص", "expect": "network"},
+  {"text": "wifi keeps dropping", "expect": "network"},
+  {"text": "الطباعة واقفة والورق مستني في الطابور", "expect": "printer"},
+  {"text": "printer not printing anything", "expect": "printer"},
+  {"text": "c drive is full", "expect": "disk"},
+  {"text": "مفيش مساحة على الجهاز", "expect": "disk"},
+  {"text": "الويندوز تقيل وبيعلق", "expect": "slow"},
+  {"text": "البي دي اف مش بيستجيب", "expect": "apphung"},
+  {"text": "الباوربوينت هنج وانا بعرض", "expect": "apphung"},
+  {"text": "جوجل كروم بيطلع صفحة بيضا", "expect": "browser"},
+  {"text": "sap gui مش بيعمل logon", "expect": "sap"},
+  {"text": "مش شايف فولدر الشير بتاع القسم", "expect": "drive"},
+  {"text": "عايز صلاحية على فولدر جديد", "expect": "unknown"},
+  {"text": "الشاشة التانية مش شغالة", "expect": "unknown"}
+]

@@ -1,0 +1,11 @@
+{
+  "_readme": "No-code playbook template: Edge pages not loading correctly. Moves Edge's page cache to quarantine (undo possible); bookmarks, passwords and history are in other folders and are not touched.",
+  "id": "nc.edge-cache",
+  "title": { "en": "Clear Edge page cache", "ar": "امسح كاش صفحات الـ Edge" },
+  "topics": ["software-problem"],
+  "steps": [
+    { "do": "closeApp", "app": "msedge" },
+    { "do": "moveToQuarantine", "path": "%LOCALAPPDATA%\\Microsoft\\Edge\\User Data\\Default\\Cache" },
+    { "do": "startApp", "app": "msedge" }
+  ]
+}

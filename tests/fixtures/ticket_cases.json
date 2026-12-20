@@ -1,0 +1,301 @@
+[
+ {
+  "text": "عايز أغير باسورد الساب",
+  "expect": "ticket:password",
+  "field": {
+   "system": "SAP ERP"
+  }
+ },
+ {
+  "text": "نسيت الباسورد بتاع السكسس فاكتور كود 21603",
+  "expect": "ticket:password",
+  "field": {
+   "system": "SAP HCM",
+   "employeeCode": "21603"
+  }
+ },
+ {
+  "text": "محتاج باسورد جديد للسكسس فاكتور",
+  "expect": "ticket:password",
+  "field": {
+   "system": "SAP HCM"
+  }
+ },
+ {
+  "text": "تغيير كلمة السر للموظف كود 21754",
+  "expect": "ticket:password",
+  "field": {
+   "employeeCode": "21754"
+  }
+ },
+ {
+  "text": "reset my SAP password please",
+  "expect": "ticket:password",
+  "field": {
+   "system": "SAP ERP"
+  }
+ },
+ {
+  "text": "I forgot my email password",
+  "expect": "ticket:password",
+  "field": {
+   "system": "Email"
+  }
+ },
+ {
+  "text": "الاكونت بتاعي اتقفل ومش عارف ادخل الويندوز",
+  "expect": "ticket:password",
+  "field": {
+   "system": "Windows"
+  }
+ },
+ {
+  "text": "عايز أعرف الباسورد بتاعي هيخلص امتى",
+  "expect": "howto:password-expiry"
+ },
+ {
+  "text": "ازاي اغير الباسورد بتاع الجهاز",
+  "expect": "howto:change-password"
+ },
+ {
+  "text": "how do I change my windows password",
+  "expect": "howto:change-password"
+ },
+ {
+  "text": "عايز أعرّف طابعة الايبي بتاعها 10.20.30.40",
+  "expect": "ticket:printer-setup",
+  "field": {
+   "ip": "10.20.30.40"
+  }
+ },
+ {
+  "text": "need a new printer installed on my laptop",
+  "expect": "ticket:printer-setup"
+ },
+ {
+  "text": "عايز اضيف طابعة الفولو مي",
+  "expect": "howto:follow-me"
+ },
+ {
+  "text": "connect me to the follow me printer",
+  "expect": "howto:follow-me"
+ },
+ {
+  "text": "الطابعة بتطلع الورق مقطوع وفيها صوت",
+  "expect": "ticket:printer-problem"
+ },
+ {
+  "text": "محتاج برنامج اوتوكاد",
+  "expect": "ticket:new-software"
+ },
+ {
+  "text": "I need Power BI desktop installed",
+  "expect": "ticket:new-software"
+ },
+ {
+  "text": "عايز ماوس جديد الماوس بايظ",
+  "expect": "ticket:new-hardware"
+ },
+ {
+  "text": "need a new keyboard",
+  "expect": "ticket:new-hardware"
+ },
+ {
+  "text": "الشاشة بتاعتي فيها خطوط",
+  "expect": "ticket:hardware"
+ },
+ {
+  "text": "الويندوز بيعمل ريستارت لوحده",
+  "expect": "ticket:windows"
+ },
+ {
+  "text": "blue screen every morning",
+  "expect": "ticket:windows"
+ },
+ {
+  "text": "الاكسيل بيقفل لوحده لما افتح الشيت",
+  "expect": "ticket:office"
+ },
+ {
+  "text": "word keeps crashing",
+  "expect": "ticket:office"
+ },
+ {
+  "text": "عايز افتح تيكت",
+  "expect": "ticket:other"
+ },
+ {
+  "text": "open a ticket for me",
+  "expect": "ticket:other"
+ },
+ {
+  "text": "الميل مليان ومش بيستقبل",
+  "expect": "playbook:outlook.mailbox"
+ },
+ {
+  "text": "my mailbox is full",
+  "expect": "playbook:outlook.mailbox"
+ },
+ {
+  "text": "عايز اعمل ارشيف للميلات القديمة",
+  "expect": "playbook:outlook.mailbox"
+ },
+ {
+  "text": "الداونلودز مليانة وعايز امسح منها",
+  "expect": "playbook:downloads.cleanup"
+ },
+ {
+  "text": "clean my downloads folder",
+  "expect": "playbook:downloads.cleanup"
+ },
+ {
+  "text": "ازاي اعمل توقيع في الاوتلوك",
+  "expect": "howto:signature"
+ },
+ {
+  "text": "how to add an email signature",
+  "expect": "howto:signature"
+ },
+ {
+  "text": "عايز اعمل رد تلقائي اني اجازة",
+  "expect": "howto:out-of-office"
+ },
+ {
+  "text": "set out of office reply",
+  "expect": "howto:out-of-office"
+ },
+ {
+  "text": "الكاميرا مش شغالة في التيمز",
+  "expect": "howto:camera-mic"
+ },
+ {
+  "text": "teams can't find my microphone",
+  "expect": "howto:camera-mic"
+ },
+ {
+  "text": "عايز صلاحية على فولدر الحسابات",
+  "expect": "ticket:share-access"
+ },
+ {
+  "text": "الساب مش راضي يفتح",
+  "expect": "playbook:sap.cache"
+ },
+ {
+  "text": "التيمز واقف",
+  "expect": "playbook:teams.cache"
+ },
+ {
+  "text": "عايز اغير باسورد الساب hcm",
+  "expect": "ticket:password",
+  "field": {
+   "system": "SAP HCM"
+  }
+ },
+ {
+  "text": "الباسورد بتاع الاجازات والمأموريات مش شغال",
+  "expect": "ticket:password",
+  "field": {
+   "system": "SAP HCM"
+  }
+ },
+ {
+  "text": "فيه ايميل مشبوه جالي من حد مش اعرفه",
+  "expect": "ticket:phishing"
+ },
+ {
+  "text": "ضغطت على لينك في رسالة phishing",
+  "expect": "ticket:phishing"
+ },
+ {
+  "text": "عايز صلاحية على الساب",
+  "expect": "ticket:sap-access"
+ },
+ {
+  "text": "need SAP authorization for a transaction",
+  "expect": "ticket:sap-access"
+ },
+ {
+  "text": "مش عارف اتصل بالـ VPN",
+  "expect": "ticket:vpn"
+ },
+ {
+  "text": "اطلب VPN للشغل من البيت",
+  "expect": "ticket:vpn"
+ },
+ {
+  "text": "الموبايل اتغير ومحتاج اعمل ريست للـ MFA",
+  "expect": "ticket:mfa"
+ },
+ {
+  "text": "مش جايلي كود التحقق",
+  "expect": "ticket:mfa"
+ },
+ {
+  "text": "عايز صلاحية على shared mailbox",
+  "expect": "ticket:shared-mailbox"
+ },
+ {
+  "text": "ضيفوني على جروب الايميل بتاع القسم",
+  "expect": "ticket:shared-mailbox"
+ },
+ {
+  "text": "new employee needs a laptop and accounts",
+  "expect": "ticket:new-joiner"
+ },
+ {
+  "text": "موظف سايب الشغل عايزين نقفل حساباته",
+  "expect": "ticket:new-joiner"
+ },
+ {
+  "text": "البروجكتور مش شغال في غرفة الاجتماعات",
+  "expect": "ticket:meeting-room"
+ },
+ {
+  "text": "meeting room speaker has no sound",
+  "expect": "ticket:meeting-room"
+ },
+ {
+  "text": "التليفون بتاع المكتب مش شغال",
+  "expect": "ticket:phone-scanner"
+ },
+ {
+  "text": "the scanner is not working",
+  "expect": "ticket:phone-scanner"
+ },
+ {
+  "text": "محتاج صلاحية على SharePoint",
+  "expect": "ticket:sharepoint-access"
+ },
+ {
+  "text": "need access to a power bi report",
+  "expect": "ticket:sharepoint-access"
+ },
+ {
+  "text": "الموقع محجوب عندي",
+  "expect": "ticket:website-unblock"
+ },
+ {
+  "text": "unblock a website please",
+  "expect": "ticket:website-unblock"
+ },
+ {
+  "text": "ازاي اعرف ان الايميل phishing",
+  "expect": "howto:spot-phishing"
+ },
+ {
+  "text": "ازاي اتصل بالواي فاي",
+  "expect": "howto:wifi-connect"
+ },
+ {
+  "text": "ازاي اعمل screenshot",
+  "expect": "howto:screenshot"
+ },
+ {
+  "text": "ازاي اظبط الايميل على موبايلي",
+  "expect": "howto:mobile-email"
+ },
+ {
+  "text": "ازاي اظبط Authenticator",
+  "expect": "howto:authenticator-setup"
+ }
+]

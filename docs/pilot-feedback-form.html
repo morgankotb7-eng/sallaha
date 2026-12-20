@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Sallaha pilot feedback</title>
+<style>
+body{font-family:"Segoe UI",Arial,sans-serif;background:#F4F7FB;color:#14233A;margin:0}
+.top{background:#0B1F3A;color:#fff;padding:22px 34px}.top h1{margin:0;font-size:22px}.top p{margin:4px 0 0;color:#B9CCE2}
+form{max-width:760px;margin:22px auto;padding:0 20px}
+.q{background:#fff;border:1px solid #D6DFEA;border-radius:10px;padding:14px 18px;margin-bottom:12px}
+.q b{display:block;margin-bottom:8px}label{margin-right:16px;cursor:pointer}textarea{width:100%;min-height:60px;font:inherit;border:1px solid #9FB3CB;border-radius:6px;padding:6px}
+button{background:#FDB913;border:0;border-radius:6px;padding:10px 20px;font:600 15px "Segoe UI";color:#0B1F3A;cursor:pointer}
+#out{white-space:pre-wrap;background:#EBF1F9;border-radius:8px;padding:12px;margin-top:12px;display:none}
+.foot{color:#4E6078;font-size:12px;margin:24px 0}
+</style></head><body>
+<div class="top"><h1>Sallaha pilot - your feedback</h1><p>2 minutes. Nothing is sent from this page: press Copy and paste the answers to IT.</p></div>
+<form id="f">
+<div class="q"><b>1. How many times did you use Sallaha this week?</b><label><input type="radio" name="uses" value="0">0</label><label><input type="radio" name="uses" value="1-2">1-2</label><label><input type="radio" name="uses" value="3-5">3-5</label><label><input type="radio" name="uses" value="6+">6+</label></div>
+<div class="q"><b>2. Did a fix solve your problem without calling IT?</b><label><input type="radio" name="solved" value="yes">Yes</label><label><input type="radio" name="solved" value="sometimes">Sometimes</label><label><input type="radio" name="solved" value="no">No</label><label><input type="radio" name="solved" value="not used">Did not try</label></div>
+<div class="q"><b>3. Was the privacy screen clear (PC name and Windows username are recorded)?</b><label><input type="radio" name="privacy" value="clear">Clear</label><label><input type="radio" name="privacy" value="unclear">Not clear</label><label><input type="radio" name="privacy" value="concern">I have a concern</label></div>
+<div class="q"><b>4. Was anything surprising, slow or confusing?</b><textarea name="confusing"></textarea></div>
+<div class="q"><b>5. Did Sallaha ever close an app or change something you did not expect?</b><label><input type="radio" name="unexpected" value="no">No</label><label><input type="radio" name="unexpected" value="yes">Yes</label><textarea name="unexpectedText" placeholder="What happened?"></textarea></div>
+<div class="q"><b>6. Which problem should Sallaha fix next?</b><textarea name="next"></textarea></div>
+<div class="q"><b>7. Would you keep Sallaha on your PC?</b><label><input type="radio" name="keep" value="yes">Yes</label><label><input type="radio" name="keep" value="maybe">Maybe</label><label><input type="radio" name="keep" value="no">No</label></div>
+<button type="button" id="copy">Copy my answers</button>
+<div id="out"></div>
+<p class="foot">Sallaha &middot; By Mohamed Kotb &middot; Senior Service Desk Team Lead</p>
+</form>
+<script>
+document.getElementById('copy').addEventListener('click', function () {
+  var f = new FormData(document.getElementById('f')), lines = ['Sallaha pilot feedback', 'Date: ' + new Date().toISOString().slice(0, 10)];
+  f.forEach(function (v, k) { if (String(v).trim()) { lines.push(k + ': ' + String(v).trim()); } });
+  var t = lines.join('\n'), o = document.getElementById('out'); o.textContent = t; o.style.display = 'block';
+  if (navigator.clipboard) { navigator.clipboard.writeText(t).then(function () { o.textContent = t + '\n\n(copied)'; }, function () {}); }
+});
+</script>
+</body></html>

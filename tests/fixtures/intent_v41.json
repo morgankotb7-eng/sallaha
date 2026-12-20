@@ -1,0 +1,58 @@
+[
+  {
+    "text": "الكاميرا مش شغالة",
+    "expect": "device"
+  },
+  {
+    "text": "camera not working",
+    "expect": "device"
+  },
+  {
+    "text": "usb device not recognized",
+    "expect": "device"
+  },
+  {
+    "text": "الكاميرا مش شغالة في التيمز",
+    "expect": "teams"
+  },
+  {
+    "text": "printer driver problem",
+    "expect": "printer"
+  },
+  {
+    "text": "windows update stuck",
+    "expect": "updates"
+  },
+  {
+    "text": "الجهاز عايز ريستارت عشان التحديثات",
+    "expect": "updates"
+  },
+  {
+    "text": "update password",
+    "expect": "unknown"
+  },
+  {
+    "text": "outlook frozen",
+    "expect": "outlook"
+  },
+  {
+    "text": "mapped drive is missing",
+    "expect": "drive"
+  },
+  {
+    "text": "الماوس مش شغال",
+    "expect": "unknown"
+  },
+  {
+    "text": "البلوتوث مش بيتعرف على السماعة",
+    "expect": "device"
+  },
+  {
+    "text": "تحديثات الاوفيس",
+    "expect": "updates"
+  },
+  {
+    "text": "عايز تعريف للماوس",
+    "expect": "device"
+  }
+]
